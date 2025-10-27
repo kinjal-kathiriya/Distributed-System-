@@ -1,9 +1,3 @@
-## CSC 435 Programming Assignment 5 (Spring 2024)
-**Jarvis College of Computing and Digital Media - DePaul University**
-
-**Student**: kinjal kathiriya ( kkathir1@depaul.edu )
-**Solution programming language**: TO-DO-write-solution-programming-language (Java)
-
 ### Requirements
 
 To run the C++ programs you will need to have GCC 12.x and CMake 3.22.x installed on your system. You will also need to install Google Protocol Buffers (ProtoBuf) and gRPC libraries and development files. On Ubuntu 22.04 you can install GCC, CMake, ProtoBuf and gRPC, and set GCC as default compiler using the following commands:
